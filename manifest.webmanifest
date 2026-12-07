@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Leão Lar - Gestão de Entregas",
+  "short_name": "Leão Lar",
+  "description": "Aplicativo de gestão de entregas da Leão Lar e Construção",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101d36",
+  "theme_color": "#101d36",
+  "icons": [
+    {
+      "src": "https://lh3.googleusercontent.com/a/ACg8ocIzgJlai9oyvymJqNgVYtOIVTJueViZ7QGBTgZJA4EoMsxXstk=s512-c-no",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
