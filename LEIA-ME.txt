@@ -1,0 +1,10 @@
+LEÃO LAR — ATUALIZAÇÃO DO ÍCONE
+
+Envie estes arquivos para a raiz do repositório gussodesouza-blip/leao-lar-construcao, substituindo os arquivos de mesmo nome quando solicitado:
+- icon-192.png
+- icon-512.png
+- manifest.webmanifest
+- icon.svg
+- sw.js
+
+O ícone PNG original enviado foi mantido em 192x192 e ampliado para 512x512. O manifesto passa a usar os arquivos locais do repositório, sem depender da imagem externa do Google.
